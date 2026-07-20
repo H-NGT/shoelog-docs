@@ -12,3 +12,4 @@ iOS / Android アプリ **ShoeLog**（シューログ）の公開ドキュメン
 ---
 
 © 2026 Hiroyuki Nagata (H-NGT)
+
