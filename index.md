@@ -10,4 +10,4 @@
 
 ---
 
-© 2026 pista-run-dev
+© 2026 Hiroyuki Nagata (H-NGT)
