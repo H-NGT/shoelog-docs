@@ -81,43 +81,76 @@
   <!-- 日本語 -->
   <section class="ja">
     <h1>プライバシーポリシー</h1>
-    <p class="updated">最終更新日: 2026年7月20日</p>
-
+    <p class="updated">最終更新日: 2026年12月20日</p>
     <p>Hiroyuki Nagata（以下「開発者」といいます）は、モバイルアプリケーション「ShoeLog」（以下「本アプリ」といいます）におけるユーザーの個人情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます）を定めます。</p>
-
     <h2>1. 開発者の情報</h2>
     <ul>
       <li>提供者: Hiroyuki Nagata（個人開発者）</li>
       <li>連絡先: nov.13.v3.0@gmail.com</li>
     </ul>
-
     <h2>2. 本アプリが扱うデータ</h2>
-    <p>本アプリは、ユーザーがランニングシューズに関する情報を端末上で記録・管理するためのアプリです。本アプリで扱うデータは以下のとおりです。</p>
-
+    <p>本アプリは、ユーザーがシューズに関する情報を端末上で記録・管理するためのアプリです。本アプリで扱うデータと、その処理・保存の場所は以下のとおりです。開発者のサーバーに送るデータはありません。</p>
+    <table>
+      <thead><tr><th>データ</th><th>扱い</th></tr></thead>
+      <tbody>
+        <tr><td>シューズ・記録・写真（2.1）</td><td>端末内で処理。iCloud 同期をオンにした場合は、本人の iCloud に保存</td></tr>
+        <tr><td>表示テーマ等の設定（2.1）</td><td>端末内で処理</td></tr>
+        <tr><td>ヘルスケアから読み取るワークアウトと距離（2.3）</td><td>端末内で処理。ユーザーが記録として保存した日付と距離は、iCloud 同期をオンにした場合、本人の iCloud に保存</td></tr>
+        <tr><td>iCloud 同期（2.4）</td><td>本人の iCloud に保存</td></tr>
+        <tr><td>バックアップファイルとふりかえり画像（2.5、2.6）</td><td>端末内で作成。保存先・共有先はユーザーが選択</td></tr>
+        <tr><td>アプリ内課金（2.7）</td><td>Apple が処理。購入済みかどうかだけを端末内に保存</td></tr>
+        <tr><td>通知（2.8）</td><td>端末内で処理（ローカル通知）</td></tr>
+      </tbody>
+    </table>
     <h3>2.1 ユーザーが入力するデータ</h3>
     <ul>
-      <li>シューズに関する情報（モデル名、ブランド、購入日、購入価格、初期距離、交換目安距離、メモ等）</li>
+      <li>シューズに関する情報（モデル名、ブランド、購入日、初期距離、交換目安距離、メモ等）</li>
       <li>ランの記録（日付、距離、シューズへの紐付け）</li>
       <li>シューズの写真</li>
       <li>表示テーマ・カラーパレット等の設定</li>
     </ul>
-
-    <h3>2.2 端末上でのみ保存されるデータ</h3>
-    <p>上記 2.1 のデータは、ユーザーの端末内のローカルストレージ（SQLite データベースおよび端末内ファイルシステム）にのみ保存されます。開発者は、これらのデータを取得したり、開発者のサーバーへ送信したりすることはありません。</p>
-
-    <h3>2.3 データのバックアップ</h3>
+    <h3>2.2 データの保存場所</h3>
+    <p>上記 2.1 のデータは、ユーザーの端末内のローカルストレージ（SQLite データベースおよび端末内ファイルシステム）に保存されます。下記 2.4 の iCloud 同期をオンにした場合に限り、ユーザー自身の iCloud にも保存されます。開発者は、これらのデータを取得したり、開発者のサーバーへ送信したりすることはありません。</p>
+    <h3>2.3 ヘルスケアのデータ（iOS、任意）</h3>
+    <p><strong>扱い: 端末内で処理</strong></p>
+    <p>この機能は、アプリ内課金（2.7）で購入した場合に使えます。購入後の案内または設定で「ワークアウトを自動で検知」をオンにし、ヘルスケアの読み取りを許可した場合に限り、本アプリは Apple のヘルスケアから次のデータを読み取ります。購入していない間は、ヘルスケアの許可を求めず、読み取りも行いません。</p>
+    <ul>
+      <li>ランニングとウォーキングのワークアウト（種目、開始・終了日時、所要時間、識別子）</li>
+      <li>ウォーキングとランニングの距離</li>
+    </ul>
+    <p>これらは、新しいワークアウトを通知し、シューズの使用距離として記録する操作を補助するためだけに使います。</p>
+    <ul>
+      <li>読み取ったデータは端末内で処理し、広告、マーケティング、解析の目的には使いません。開発者や第三者にも提供しません。</li>
+      <li>本アプリがヘルスケアにデータを書き込むことはありません。</li>
+      <li>検知したワークアウトの一覧、所要時間、識別子、およびヘルスケアから取り込んだ記録であることを示す情報は、端末内にのみ保存し、iCloud 同期では送信しません。</li>
+      <li>ユーザーが記録シートで内容を確認して保存した記録の日付と距離は、手入力の記録と同じ「ランの記録」として扱います。iCloud 同期がオンの場合は、ユーザー自身の iCloud に保存されます。</li>
+      <li>下記 2.5 のバックアップファイルには、ランの記録の一部として所要時間などが含まれる場合があります。</li>
+    </ul>
+    <h3>2.4 iCloud 同期（iOS、任意）</h3>
+    <p><strong>扱い: 本人の iCloud に保存</strong></p>
+    <p>この機能は、アプリ内課金（2.7）で購入した場合に使えます。購入すると同期を始め、設定の「iCloud で自動同期」からいつでもオフにできます。オンの場合に限り、シューズの情報、ランの記録（日付、距離、メモ、シューズへの紐付け）、シューズの写真を、ユーザー自身の iCloud（Apple の CloudKit のプライベートデータベース）に保存し、同じ Apple アカウントの端末間で同期します。購入していない間は同期しません。開発者は、この領域に保存されたデータを閲覧できません。</p>
+    <h3>2.5 データのバックアップ</h3>
+    <p><strong>扱い: 端末内で処理（書き出し先はユーザーが選択）</strong></p>
     <p>本アプリには、シューズ情報・ラン記録・画像をまとめて 1 つのファイルに書き出し（エクスポート）、別の端末で取り込む（インポート）機能があります。書き出されたファイルの保存先・共有先・取り扱いは、ユーザー自身の操作と管理に委ねられます。開発者はこのファイルにアクセスしません。</p>
-
+    <h3>2.6 ふりかえり画像の共有</h3>
+    <p><strong>扱い: 端末内で処理（共有先はユーザーが選択）</strong></p>
+    <p>本アプリは、月間・年間の記録をまとめた画像を端末内で作成します。画像に入るのは、期間、合計距離、記録回数、シューズの数、使用距離の長いシューズの名前と距離、アプリ名です。メモ、ワークアウトの時刻・所要時間・心拍・ルート、ユーザーの氏名は入りません。画像は、ユーザーが共有の操作をしたときに、ユーザーが選んだ相手やアプリにだけ渡されます。</p>
+    <h3>2.7 アプリ内課金（iOS、任意）</h3>
+    <p><strong>扱い: Apple が処理</strong></p>
+    <p>「自動記録とiCloud同期」の購入、支払い、返金は Apple が処理します。開発者は、クレジットカード番号などの支払い情報を受け取りません。本アプリは、端末上で Apple から購入の状態（購入済みか、取り消されたか）を確認し、購入済みかどうかだけを端末内に保存します。この情報を開発者のサーバーや第三者の課金サービスに送ることはありません。</p>
+    <h3>2.8 通知（iOS、任意）</h3>
+    <p><strong>扱い: 端末内で処理</strong></p>
+    <p>検知したワークアウトの通知は、端末内で作成するローカル通知です。通知のために、ユーザーのデータや通知用の識別子を開発者や第三者のサーバーへ送ることはありません。iCloud 同期をオンにした場合は、iCloud 上の変更を知らせる通知を Apple から受け取ります。</p>
     <h2>3. 個人情報の取得・送信について</h2>
     <p>本アプリは、以下のいずれも行いません。</p>
     <ul>
       <li>ユーザーの氏名、メールアドレス、電話番号、住所その他の個人情報の取得</li>
-      <li>位置情報、連絡先、ヘルスケアデータの取得（本ポリシー更新日時点）</li>
+      <li>位置情報、連絡先の取得</li>
+      <li>ヘルスケアデータの開発者または第三者への送信</li>
       <li>解析・トラッキング目的でのデータ送信（Google Analytics、Firebase Analytics、Sentry 等の SDK は組み込んでいません）</li>
       <li>第三者広告ネットワークによる広告 ID 等の利用</li>
       <li>ユーザーアカウントの作成・サーバー認証</li>
     </ul>
-
     <h2>4. 権限の利用目的</h2>
     <p>本アプリは、iOS において以下のシステム権限の許可を求める場合があります。</p>
     <table>
@@ -126,33 +159,33 @@
         <tr><td>写真ライブラリ（読み取り）</td><td>シューズの写真として既存の画像を選択するため</td></tr>
         <tr><td>写真ライブラリ（保存）</td><td>アプリ内で編集した画像をカメラロールへ保存するため</td></tr>
         <tr><td>カメラ</td><td>シューズの写真を撮影するため</td></tr>
+        <tr><td>ヘルスケア（読み取りのみ）</td><td>ランニングとウォーキングのワークアウトを検知し、距離を記録するため</td></tr>
+        <tr><td>通知</td><td>検知したワークアウトの記録を促すため</td></tr>
       </tbody>
     </table>
-    <p>これらの権限により取得した画像は、本アプリの端末内ストレージにのみ保存され、外部送信はされません。</p>
-
+    <p>写真ライブラリとカメラから取得した画像は、本アプリの端末内ストレージに保存されます。iCloud 同期をオンにした場合は、シューズの写真がユーザー自身の iCloud にも保存されます。それ以外の外部送信はされません。</p>
     <h2>5. クッキー・トラッキング技術</h2>
     <p>本アプリはクッキー、IDFA（広告識別子）その他のトラッキング技術を利用しません。App Tracking Transparency に基づくトラッキング許可は要求しません。</p>
-
     <h2>6. 子どもについて</h2>
     <p>本アプリは年齢を問わず利用可能ですが、特に子ども向けに設計されたものではありません。本アプリは個人情報を収集しないため、子どもからの個人情報を取得することもありません。</p>
-
     <h2>7. データの削除</h2>
     <p>本アプリ内のデータを削除する方法は以下のとおりです。</p>
     <ul>
       <li>アプリ内のシューズ削除・ラン削除機能による個別削除</li>
       <li>本アプリをアンインストールすることによる、端末内ローカルデータの一括削除</li>
     </ul>
-
+    <p>iCloud 同期がオンのときにアプリ内でシューズや記録を削除すると、iCloud 上の同じデータも削除されます。同期をオフにしたり、本アプリをアンインストールしたりしても、iCloud 上のデータは残ります。iCloud 上のデータをまとめて削除するには、iOS の設定アプリの iCloud ストレージ管理から本アプリのデータを削除してください。</p>
+    <p>ヘルスケアの読み取り許可は、iOS の設定アプリまたはヘルスケアアプリからいつでも取り消せます。</p>
     <h2>8. 第三者サービス</h2>
     <p>本アプリ自体は外部の解析・広告サービスを利用していませんが、以下の Apple 提供サービスを利用する場合があります。</p>
     <ul>
       <li>App Store によるアプリ配信・更新</li>
+      <li>iCloud（CloudKit）によるデータの同期（ユーザーがオンにした場合）</li>
+      <li>App Store によるアプリ内課金（購入・復元・返金）</li>
     </ul>
     <p>これらの利用については Apple のプライバシーポリシーが適用されます。</p>
-
     <h2>9. 本ポリシーの変更</h2>
     <p>法令の変更や本アプリの機能追加等により、本ポリシーを改定することがあります。重要な変更がある場合は、本ページの「最終更新日」を更新し、本アプリのアップデートのリリースノート等で告知します。</p>
-
     <h2>10. お問い合わせ</h2>
     <p>本ポリシーまたは本アプリのプライバシーに関するお問い合わせは、以下までご連絡ください。</p>
     <ul>
@@ -165,43 +198,76 @@
   <!-- English -->
   <section class="en">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: July 20, 2026</p>
-
+    <p class="updated">Last updated: December 20, 2026</p>
     <p>Hiroyuki Nagata (hereinafter "the Developer") sets forth this Privacy Policy (hereinafter "this Policy") regarding the handling of users' personal information in the mobile application "ShoeLog" (hereinafter "the App").</p>
-
     <h2>1. Developer Information</h2>
     <ul>
       <li>Provider: Hiroyuki Nagata (individual developer)</li>
       <li>Contact: nov.13.v3.0@gmail.com</li>
     </ul>
-
     <h2>2. Data Handled by the App</h2>
-    <p>The App is an application for users to record and manage information about their running shoes on their device.</p>
-
+    <p>The App is an application for users to record and manage information about their shoes on their device. The data it handles, and where that data is processed or stored, is as follows. No data is sent to a server operated by the Developer.</p>
+    <table>
+      <thead><tr><th>Data</th><th>Handling</th></tr></thead>
+      <tbody>
+        <tr><td>Shoes, records, photos (2.1)</td><td>Processed on your device. Stored in your own iCloud if iCloud sync is on</td></tr>
+        <tr><td>Theme and other settings (2.1)</td><td>Processed on your device</td></tr>
+        <tr><td>Workouts and distance read from Apple Health (2.3)</td><td>Processed on your device. The date and distance you save as a record are stored in your own iCloud if iCloud sync is on</td></tr>
+        <tr><td>iCloud sync (2.4)</td><td>Stored in your own iCloud</td></tr>
+        <tr><td>Backup files and recap images (2.5, 2.6)</td><td>Created on your device. You choose where they go</td></tr>
+        <tr><td>In-app purchase (2.7)</td><td>Processed by Apple. Only whether you have purchased is stored on your device</td></tr>
+        <tr><td>Notifications (2.8)</td><td>Processed on your device (local notifications)</td></tr>
+      </tbody>
+    </table>
     <h3>2.1 Data Entered by the User</h3>
     <ul>
-      <li>Shoe information (model name, brand, purchase date, purchase price, initial distance, replacement-target distance, notes, etc.)</li>
+      <li>Shoe information (model name, brand, purchase date, initial distance, replacement-target distance, notes, etc.)</li>
       <li>Run records (date, distance, association with a shoe)</li>
       <li>Photos of shoes</li>
       <li>Theme / color palette settings</li>
     </ul>
-
-    <h3>2.2 Data Stored Only on the Device</h3>
-    <p>The data in 2.1 is stored only in local storage on the user's device (SQLite database and the device's file system). The Developer does not obtain this data or transmit it to any developer-operated server.</p>
-
-    <h3>2.3 Data Backup</h3>
+    <h3>2.2 Where Data Is Stored</h3>
+    <p>The data in 2.1 is stored in local storage on the user's device (SQLite database and the device's file system). Only if you turn on iCloud sync (2.4) is it also stored in your own iCloud. The Developer does not obtain this data or transmit it to any developer-operated server.</p>
+    <h3>2.3 Health Data (iOS, optional)</h3>
+    <p><strong>Handling: processed on your device</strong></p>
+    <p>This feature requires the in-app purchase (2.7). Only if you turn on automatic workout detection, either right after the purchase or in Settings, and grant read access to Apple Health, the App reads the following data from Apple Health. Without the purchase, the App neither asks for access to Apple Health nor reads from it.</p>
+    <ul>
+      <li>Running and walking workouts (activity type, start and end time, duration, identifier)</li>
+      <li>Walking and running distance</li>
+    </ul>
+    <p>This data is used solely to notify you of new workouts and to help you record them as distance on your shoes.</p>
+    <ul>
+      <li>The data is processed on your device. It is not used for advertising, marketing, or analytics, and is not provided to the Developer or any third party.</li>
+      <li>The App does not write any data to Apple Health.</li>
+      <li>The list of detected workouts, durations, identifiers, and the information that a record came from Apple Health are stored only on your device and are not sent by iCloud sync.</li>
+      <li>The date and distance of a record that you review and save on the record sheet are treated as a run record, the same as one entered by hand. If iCloud sync is on, they are stored in your own iCloud.</li>
+      <li>The backup file described in 2.5 may include the duration and similar details as part of run records.</li>
+    </ul>
+    <h3>2.4 iCloud Sync (iOS, optional)</h3>
+    <p><strong>Handling: stored in your own iCloud</strong></p>
+    <p>This feature requires the in-app purchase (2.7). Sync starts after the purchase, and you can turn it off at any time in Settings. Only while it is on, shoe information, run records (date, distance, notes, association with a shoe), and photos of shoes are stored in your own iCloud (the private database of Apple's CloudKit) and synced between devices that use the same Apple Account. Nothing is synced without the purchase. The Developer cannot view data stored there.</p>
+    <h3>2.5 Data Backup</h3>
+    <p><strong>Handling: processed on your device (you choose where to export)</strong></p>
     <p>The App lets you export your shoe information, run records, and images into a single file, and import it on another device. The storage location, sharing, and handling of the exported file are entirely under your own control and management. The Developer does not access this file.</p>
-
+    <h3>2.6 Sharing a Recap Image</h3>
+    <p><strong>Handling: processed on your device (you choose where to share)</strong></p>
+    <p>The App creates an image that summarizes a month or a year of records on your device. It contains the period, total distance, number of records, number of shoes, the names and distances of your most-used shoes, and the App's name. It does not contain notes, workout times, durations, heart rate, routes, or your name. The image is passed only to the person or app you choose when you share it.</p>
+    <h3>2.7 In-App Purchase (iOS, optional)</h3>
+    <p><strong>Handling: processed by Apple</strong></p>
+    <p>Apple processes the purchase, payment, and refund of the automatic recording and iCloud sync features. The Developer does not receive payment details such as credit card numbers. The App checks the purchase status (purchased or revoked) with Apple on your device and stores only whether you have purchased on your device. This information is not sent to a developer-operated server or a third-party billing service.</p>
+    <h3>2.8 Notifications (iOS, optional)</h3>
+    <p><strong>Handling: processed on your device</strong></p>
+    <p>Notifications about detected workouts are local notifications created on your device. No user data or notification identifier is sent to the Developer or a third-party server for this purpose. If iCloud sync is on, the App receives notifications from Apple about changes in your iCloud.</p>
     <h2>3. Collection and Transmission of Personal Information</h2>
     <p>The App does NOT do any of the following:</p>
     <ul>
       <li>Collect personal information such as name, email address, phone number, address</li>
-      <li>Collect location data, contacts, or health data (as of the date of this Policy)</li>
+      <li>Collect location data or contacts</li>
+      <li>Send health data to the Developer or any third party</li>
       <li>Send data for analytics or tracking purposes (no Google Analytics, Firebase Analytics, Sentry, or similar SDKs are integrated)</li>
       <li>Use advertising IDs through third-party ad networks</li>
       <li>Create user accounts or perform server-side authentication</li>
     </ul>
-
     <h2>4. Use of System Permissions</h2>
     <p>The App may request the following system permissions on iOS:</p>
     <table>
@@ -210,33 +276,33 @@
         <tr><td>Photo Library (read)</td><td>To pick existing photos as shoe images</td></tr>
         <tr><td>Photo Library (write)</td><td>To save edited images to the camera roll</td></tr>
         <tr><td>Camera</td><td>To capture photos of shoes</td></tr>
+        <tr><td>Health (read only)</td><td>To detect running and walking workouts and record their distance</td></tr>
+        <tr><td>Notifications</td><td>To prompt you to record a detected workout</td></tr>
       </tbody>
     </table>
-    <p>Images obtained through these permissions are stored only in the App's local storage; they are not transmitted externally.</p>
-
+    <p>Images obtained from the photo library and camera are stored in the App's local storage. If iCloud sync is on, photos of shoes are also stored in your own iCloud. They are not otherwise transmitted externally.</p>
     <h2>5. Cookies and Tracking Technologies</h2>
     <p>The App does not use cookies, IDFA, or other tracking technologies. The App does not request App Tracking Transparency permission.</p>
-
     <h2>6. Children</h2>
     <p>The App is usable regardless of age but is not specifically designed for children. Because the App does not collect personal information, no personal information from children is obtained.</p>
-
     <h2>7. Data Deletion</h2>
     <p>You may delete data in the App as follows:</p>
     <ul>
       <li>Delete individual shoes / run records via in-app deletion features</li>
       <li>Uninstall the App to bulk-delete all device-local data</li>
     </ul>
-
+    <p>When iCloud sync is on, deleting a shoe or record in the App also deletes it from iCloud. Turning sync off or uninstalling the App does not delete data in iCloud. To delete all of it, remove the App's data from iCloud storage management in the iOS Settings app.</p>
+    <p>You can revoke Health read access at any time in the iOS Settings app or the Health app.</p>
     <h2>8. Third-Party Services</h2>
     <p>The App itself does not use external analytics or advertising services. However, the following Apple-provided services may be used:</p>
     <ul>
       <li>App Store (app distribution and updates)</li>
+      <li>iCloud (CloudKit) for data sync, if you turn it on</li>
+      <li>App Store in-app purchase (purchase, restore, refund)</li>
     </ul>
     <p>Use of these services is governed by Apple's privacy policy.</p>
-
     <h2>9. Changes to This Policy</h2>
     <p>This Policy may be revised due to changes in law or to the App's features. When a material change occurs, the "Last updated" date on this page will be revised and the change will be noted in release notes or similar communications.</p>
-
     <h2>10. Contact</h2>
     <p>For questions about this Policy or the App's privacy practices, please contact:</p>
     <ul>
