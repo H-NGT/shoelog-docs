@@ -1,0 +1,53 @@
+/* 色はアプリの標準テーマ（インディゴ）と同じ */
+:root {
+  --bg: #f7f7f8; --surface: #ffffff; --fg: #18181b; --muted: #6b7280; --border: #e5e7eb;
+  --accent: #4f46e5; --accent-soft: #eef2ff; --accent-fg: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0b0e; --surface: #18181b; --fg: #fafafa; --muted: #a1a1aa; --border: #27272a;
+    --accent: #818cf8; --accent-soft: #1e1b4b; --accent-fg: #0b0b0e;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg); line-height: 1.85; overflow-wrap: anywhere;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 64px; }
+.banner { display: block; border-radius: 14px; overflow: hidden; background: #eef2ff; margin-bottom: 14px; }
+.banner img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 1; }
+.langbar { display: flex; gap: 8px; margin-bottom: 14px; }
+.langbar button {
+  padding: 7px 18px; font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--muted);
+}
+.langbar button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-top: 10px solid var(--accent);
+  border-radius: 14px; padding: 26px 28px 32px;
+}
+h1 { font-size: 1.75rem; font-weight: 800; line-height: 1.35; margin: 0 0 8px; }
+h2 { font-size: 1.2rem; font-weight: 700; margin: 2.4em 0 .6em; padding-top: 1.4em; border-top: 1px solid var(--border); }
+h3 { font-size: 1.02rem; font-weight: 700; margin: 1.8em 0 .4em; }
+p, li, td, th { font-size: 1rem; }
+ul { padding-left: 1.3em; }
+li { margin: 4px 0; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--border); margin: 2em 0 1em; }
+code { background: var(--accent-soft); border-radius: 5px; padding: 1px 5px; font-size: .9em; }
+.updated { color: var(--muted); font-size: .9rem; margin: 0 0 24px; }
+table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+th, td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+th { background: var(--accent-soft); font-weight: 600; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 22px 4px 0; font-size: .9rem; }
+.links a { color: var(--muted); }
+.copyright { color: var(--muted); font-size: .8rem; margin: 14px 4px 0; }
+[data-lang="ja"] .en, [data-lang="en"] .ja { display: none; }
+@media (max-width: 560px) {
+  .card { padding: 20px 18px 26px; }
+  h1 { font-size: 1.5rem; }
+  p, li, td, th { font-size: .95rem; }
+  th, td { padding: 7px 9px; }
+}

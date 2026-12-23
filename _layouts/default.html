@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{% if page.url == "/" or page.url == "/index.html" %}ShoeLog{% else %}{{ page.title | default: "ドキュメント" }}｜ShoeLog{% endif %}</title>
+<meta name="description" content="{{ site.description }}" />
+<link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body>
+<div class="wrap">
+  <a class="banner" href="./index.html"><img src="./assets/header.png" alt="shoelog" width="3200" height="800"></a>
+  <main class="card">
+{{ content }}
+  </main>
+  <nav class="links">
+    <a href="./index.html">ドキュメント一覧</a>
+    <a href="./privacy.html">プライバシーポリシー</a>
+    <a href="./terms.html">利用規約</a>
+    <a href="./support.html">サポート</a>
+    <a href="./oss-licenses.html">ライセンス</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSe69NnyvhHl3yPDGhgKHSQxOoq8ul2ysivGtVawWuqIn9bQeg/viewform">靴の追加・ご要望</a>
+  </nav>
+  <p class="copyright">© 2026 Hiroyuki Nagata (H-NGT)</p>
+</div>
+</body>
+</html>

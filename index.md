@@ -1,13 +1,10 @@
 # ShoeLog
 
-ランニングシューズの走行距離・履歴を記録する iOS / Android アプリ。
+靴の使用距離と履歴を記録する iPhone アプリ「シューログ」のドキュメントです。
 
-## ドキュメント
-
+- [App Store で見る](https://apps.apple.com/jp/app/id6776298628)
+- [サポート / よくある質問](./support.md)
 - [プライバシーポリシー](./privacy.html)
 - [利用規約](./terms.html)
-- [サポート / FAQ](./support.md)
-
----
-
-© 2026 Hiroyuki Nagata (H-NGT)
+- [オープンソースライセンス](./oss-licenses.md)
+- [靴の追加・ご要望（Google フォーム）](https://docs.google.com/forms/d/e/1FAIpQLSe69NnyvhHl3yPDGhgKHSQxOoq8ul2ysivGtVawWuqIn9bQeg/viewform)
